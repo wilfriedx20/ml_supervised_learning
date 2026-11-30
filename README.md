@@ -1,4 +1,4 @@
-# ML Exercises
+# ml_supervised_learning
 
 Dépôt de mes exercices et mini-projets en **apprentissage supervisé** (classification et régression), menés de bout en bout avec **scikit-learn**.
 
